@@ -1,36 +1,51 @@
-#Atividades
+# DDMA26 - Projetos Godot
 
-##Atividade 09 - Movimentação Top-Down
+Repositório utilizado para armazenar as atividades desenvolvidas na disciplina utilizando Godot Engine 4.
+
+# Atividades
+
+## Atividade 09 - Movimentação Top-Down
 
 Projeto de movimentação de personagem em um jogo 2D Top-Down utilizando GDScript.
 
-##Funcionalidades:
+### Funcionalidades
 
-Movimentação em 4 direções
-CharacterBody2D
-Input do teclado
-Estrutura básica de jogo Top-Down
+- Movimentação em 4 direções
+- CharacterBody2D
+- Input do teclado
+- Estrutura básica de jogo Top-Down
 
-##Atividade 11 - Item Coletável com HUD e Reposicionamento Aleatório
+---
 
-## Descrição
+## Atividade 11 - Item Coletável com HUD e Reposicionamento Aleatório
+
+### Descrição
 
 Projeto desenvolvido em Godot 4 para implementar um item coletável em um jogo Top-Down 2D.
 
 Ao encostar no item, o contador da HUD é atualizado e o item reaparece em uma posição aleatória visível na tela.
 
-## Funcionalidades
+### Funcionalidades
 
 - Item coletável usando Area2D
-- Detecção de colisão com body_entered
+- Detecção de colisão com `body_entered`
 - HUD com contador de itens coletados
 - Reposicionamento aleatório do item
 - Movimentação do player Top-Down
 
-## Créditos dos Sprites
+### Créditos dos Sprites
 
 Sprites utilizados: Sprout Lands - Basic Pack  
 Autor: Cup Nooble
 
 Disponível em:  
 https://cupnooble.itch.io/sprout-lands-asset-pack
+
+## Tecnologias Utilizadas
+
+- Godot Engine 4
+- GDScript
+
+## Autora
+
+Gabriele Barros Oliveira
